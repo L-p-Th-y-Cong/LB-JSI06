@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TankWiki - Trang chủ</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <a href="home.html" class="brand">
+        TANK<span>WIKI</span>
+    </a>
+
+    <nav>
+        <a href="home.html" class="active">Trang chủ</a>
+        <a href="tanks.html">Tất cả Tank</a>
+    </nav>
+
+    <div class="nav-user">
+        <span id="currentUser"></span>
+        <button id="logoutBtn" class="logout-btn">
+            Đăng xuất
+        </button>
+    </div>
+
+</header>
+
+
+<main>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="eyebrow">
+                WORLD WAR II • 1939 — 1945
+            </p>
+
+            <h1>
+                Khám phá những cỗ máy
+                <span>thép</span> của WWII
+            </h1>
+
+            <p>
+                Một thư viện nhỏ về những dòng xe tăng tiêu biểu
+                của Hoa Kỳ, Liên Xô và Đức trong Thế chiến II.
+            </p>
+
+            <a href="tanks.html" class="primary-btn">
+                Khám phá 27 Tank →
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="countries-section">
+
+        <div class="section-heading">
+            <p class="eyebrow">THREE NATIONS</p>
+            <h2>Chọn quốc gia</h2>
+        </div>
+
+        <div class="country-grid">
+
+            <a href="tanks.html?country=USA" class="country-card usa">
+
+                <div class="country-symbol">★</div>
+
+                <div>
+                    <h3>United States</h3>
+                    <p>USA</p>
+                    <small>9 tanks</small>
+                </div>
+
+            </a>
+
+
+            <a href="tanks.html?country=Soviet" class="country-card soviet">
+
+                <div class="country-symbol">★</div>
+
+                <div>
+                    <h3>Soviet Union</h3>
+                    <p>USSR</p>
+                    <small>9 tanks</small>
+                </div>
+
+            </a>
+
+
+            <a href="tanks.html?country=Germany" class="country-card german">
+
+                <div class="country-symbol">★</div>
+
+                <div>
+                    <h3>Germany</h3>
+                    <p>GER</p>
+                    <small>9 tanks</small>
+                </div>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <section class="categories-section">
+
+        <div class="section-heading">
+            <p class="eyebrow">TANK CLASSES</p>
+            <h2>Ba loại xe tăng</h2>
+        </div>
+
+        <div class="category-grid">
+
+            <a href="tanks.html?type=light" class="category-card">
+                <span class="category-number">01</span>
+                <h3>Light Tank</h3>
+                <p>Xe tăng hạng nhẹ</p>
+            </a>
+
+            <a href="tanks.html?type=medium" class="category-card">
+                <span class="category-number">02</span>
+                <h3>Medium Tank</h3>
+                <p>Xe tăng hạng trung</p>
+            </a>
+
+            <a href="tanks.html?type=heavy" class="category-card">
+                <span class="category-number">03</span>
+                <h3>Heavy Tank</h3>
+                <p>Xe tăng hạng nặng</p>
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+    <p>TankWiki — Educational WWII Tank Project</p>
+</footer>
+
+
+<script src="js/auth.js"></script>
+<script src="js/home.js"></script>
+
+</body>
+</html>
